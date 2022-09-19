@@ -1,13 +1,13 @@
 # Build Instructions
 
-* [Windows](https://github.com/opensim-org/opensim-gui/wiki/Build-Instructions#windows)
-  * [Build Instructions](https://github.com/opensim-org/opensim-gui/wiki/Build-Instructions#build-instructions-1)
-  * [Configuration](https://github.com/opensim-org/opensim-gui/wiki/Build-Instructions#configuration)
-  * [Troubleshooting](https://github.com/opensim-org/opensim-gui/wiki/Build-Instructions#troubleshooting)
-* [Linux (Ubuntu)](https://github.com/opensim-org/opensim-gui/wiki/Build-Instructions#linux-ubuntu)
-  * [Build Instructions](https://github.com/opensim-org/opensim-gui/wiki/Build-Instructions#build-instructions-2)
-  * [Configuration](https://github.com/opensim-org/opensim-gui/wiki/Build-Instructions#configuration-1)
-  * [Troubleshooting](https://github.com/opensim-org/opensim-gui/wiki/Build-Instructions#troubleshooting-1)
+* [Windows](https://github.com/opensim-org/opensim-core/wiki/Build-Instructions#windows)
+  * [Build Instructions](https://github.com/opensim-org/opensim-core/wiki/Build-Instructions#build-instructions-1)
+  * [Configuration](https://github.com/opensim-org/opensim-core/wiki/Build-Instructions#configuration)
+  * [Troubleshooting](https://github.com/opensim-org/opensim-core/wiki/Build-Instructions#troubleshooting)
+* [Linux (Ubuntu)](https://github.com/opensim-org/opensim-core/wiki/Build-Instructions#linux-ubuntu)
+  * [Build Instructions](https://github.com/opensim-org/opensim-core/wiki/Build-Instructions#build-instructions-2)
+  * [Configuration](https://github.com/opensim-org/opensim-core/wiki/Build-Instructions#configuration-1)
+  * [Troubleshooting](https://github.com/opensim-org/opensim-core/wiki/Build-Instructions#troubleshooting-1)
 * Mac (Upcoming)
 
 # Windows
@@ -107,11 +107,11 @@ Note: Tested on Ubuntu 18.04. These instructions should work for other distribut
     * **Error message**:
 
           Error: While executing opensim once installed: Failed to load one or more dynamic libraries for OpenSim.
-          java.langUnsatisfiedLinkError: /opt/opensim-gui/sdk/lib/libosimJavaJNI.so: libadolc.so.2: cannot open shared object file: No such file or directory.
+          java.langUnsatisfiedLinkError: /opt/opensim-core/sdk/lib/libosimJavaJNI.so: libadolc.so.2: cannot open shared object file: No such file or directory.
 
     * **Solution**:
 
-      Add the following two lines to the beginning of the file: `/opt/opensim-gui/bin/opensim`.
+      Add the following two lines to the beginning of the file: `/opt/opensim-core/bin/opensim`.
 
           export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/home/<user>/opensim-workspace/opensim-core-dependencies/adol-c/lib64
           export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/home/<user>/opensim-workspace/opensim-core-dependencies/ipopt/lib
