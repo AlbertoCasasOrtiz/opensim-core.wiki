@@ -1,13 +1,13 @@
 # Build Instructions
 
-* [Windows](https://github.com/opensim-org/opensim-core/wiki/Build-Instructions#windows)
-  * [Build Instructions](https://github.com/opensim-org/opensim-core/wiki/Build-Instructions#build-instructions-1)
-  * [Configuration](https://github.com/opensim-org/opensim-core/wiki/Build-Instructions#configuration)
-  * [Troubleshooting](https://github.com/opensim-org/opensim-core/wiki/Build-Instructions#troubleshooting)
-* [Linux (Ubuntu)](https://github.com/opensim-org/opensim-core/wiki/Build-Instructions#linux-ubuntu)
-  * [Build Instructions](https://github.com/opensim-org/opensim-core/wiki/Build-Instructions#build-instructions-2)
-  * [Configuration](https://github.com/opensim-org/opensim-core/wiki/Build-Instructions#configuration-1)
-  * [Troubleshooting](https://github.com/opensim-org/opensim-core/wiki/Build-Instructions#troubleshooting-1)
+* [Windows](https://github.com/AlbertoCasasOrtiz/opensim-core/wiki/Build-Instructions#windows)
+  * [Build Instructions](https://github.com/AlbertoCasasOrtiz/opensim-core/wiki/Build-Instructions#build-instructions-1)
+  * [Configuration](https://github.com/AlbertoCasasOrtiz/opensim-core/wiki/Build-Instructions#configuration)
+  * [Troubleshooting](https://github.com/AlbertoCasasOrtiz/opensim-core/wiki/Build-Instructions#troubleshooting)
+* [Linux (Ubuntu)](https://github.com/AlbertoCasasOrtiz/opensim-core/wiki/Build-Instructions#linux-ubuntu)
+  * [Build Instructions](https://github.com/AlbertoCasasOrtiz/opensim-core/wiki/Build-Instructions#build-instructions-2)
+  * [Configuration](https://github.com/AlbertoCasasOrtiz/opensim-core/wiki/Build-Instructions#configuration-1)
+  * [Troubleshooting](https://github.com/AlbertoCasasOrtiz/opensim-core/wiki/Build-Instructions#troubleshooting-1)
 * Mac (Upcoming)
 
 # Windows
